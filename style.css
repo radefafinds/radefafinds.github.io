@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--ink:light-dark(#3a1a0c,#fff1e6);--soft:light-dark(#5b3422,#f2cdb9);--line:light-dark(#8a3a1c,#f5a77f);--card:light-dark(rgba(196,120,80,.72),rgba(120,52,40,.62));--card2:light-dark(rgba(160,96,60,.55),rgba(80,32,26,.55));--cardink:#fff8f2;--btn:light-dark(#8a3a1c,#ffd9a8);--btnink:light-dark(#fff8f2,#3a1a0c)}
+:root{color-scheme:light;--ink:light-dark(#3a1a0c,#fff1e6);--soft:light-dark(#5b3422,#f2cdb9);--line:light-dark(#8a3a1c,#f5a77f);--card:light-dark(rgba(196,120,80,.72),rgba(120,52,40,.62));--card2:light-dark(rgba(160,96,60,.55),rgba(80,32,26,.55));--cardink:#fff8f2;--btn:light-dark(#8a3a1c,#ffd9a8);--btnink:light-dark(#fff8f2,#3a1a0c)}
 *{box-sizing:border-box;min-width:0}
 html{min-height:100%;background:light-dark(#f8d9c2,#2a1418)}
 body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.5 Montserrat,system-ui,sans-serif;overflow-x:clip;position:relative}
