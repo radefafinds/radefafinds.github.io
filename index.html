@@ -25,8 +25,8 @@
 const D=window.RF||{today:[],older:[]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("upd").textContent=D.updated?"Update "+D.updated:"";
-document.getElementById("today").innerHTML=D.today.map(p=>`<li class="it"><div class="no" aria-label="Nomor ${p.n}">${p.n}</div><h2>${esc(p.name)}</h2><p>${esc(p.why)}</p><div class="meta"><b>${esc(p.price)}</b><span>${esc(p.sold)}</span></div><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Lihat di Shopee →</a></li>`).join("");
-document.getElementById("older").innerHTML=D.older.length?D.older.map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}<span>${esc(p.date)}</span></a></li>`).join(""):'<li><p class="empty">Belum ada, besok mulai terisi.</p></li>';
+document.getElementById("today").innerHTML=[...D.today].sort((x,y)=>y.n-x.n).map(p=>`<li class="it"><div class="no" aria-label="Nomor ${p.n}">${p.n}</div><h2>${esc(p.name)}</h2><p>${esc(p.why)}</p><div class="meta"><b>${esc(p.price)}</b><span>${esc(p.sold)}</span></div><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Lihat di Shopee →</a></li>`).join("");
+document.getElementById("older").innerHTML=D.older.length?[...D.older].sort((x,y)=>(y.added||0)-(x.added||0)).map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}<span>${esc(p.date)}</span></a></li>`).join(""):'<li><p class="empty">Belum ada, besok mulai terisi.</p></li>';
 }
 </script>
 </body>
