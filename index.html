@@ -7,6 +7,12 @@
 <meta name="description" content="Barang berguna yang lagi laris, pilihan @radefa.finds.">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+.th{grid-row:span 3;position:relative;width:64px;height:64px}
+.th img{width:64px;height:64px;border-radius:10px;object-fit:cover;background:#fff;display:block;border:2px solid var(--line)}
+.th .no{position:absolute;left:-8px;top:-8px;width:28px;height:28px;border-radius:50%;font-size:15px;background:var(--line);border:2px solid #fff8f2;grid-row:auto}
+.prev .tm{flex:none;width:40px;height:40px;border-radius:8px;object-fit:cover;background:#fff}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -25,8 +31,8 @@ const render=()=>{
 const D=window.RF||{today:[],older:[]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("upd").textContent=D.updated?"Update "+D.updated:"";
-document.getElementById("today").innerHTML=[...D.today].sort((x,y)=>y.n-x.n).map(p=>`<li class="it"><div class="no" aria-label="Nomor ${p.n}">${p.n}</div><h2>${esc(p.name)}</h2><p>${esc(p.why)}</p><div class="meta"><b>${esc(p.price)}</b><span>${esc(p.sold)}</span></div><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Lihat di Shopee →</a></li>`).join("");
-document.getElementById("older").innerHTML=D.older.length?[...D.older].sort((x,y)=>(y.n||0)-(x.n||0)).map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener"><b style="flex:none;min-width:34px;height:34px;border-radius:9px;background:var(--card2);display:grid;place-items:center;font-weight:800;color:#ffe9b0">${esc(p.n||'')}</b><em style="flex:1;font-style:normal">${esc(p.name)}</em><span>${esc(p.date)}</span></a></li>`).join(""):'<li><p class="empty">Belum ada, besok mulai terisi.</p></li>';
+document.getElementById("today").innerHTML=[...D.today].sort((x,y)=>y.n-x.n).map(p=>`<li class="it"><div class="th">${p.img?`<img src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}<div class="no" aria-label="Nomor ${p.n}">${p.n}</div></div><h2>${esc(p.name)}</h2><p>${esc(p.why)}</p><div class="meta"><b>${esc(p.price)}</b><span>${esc(p.sold)}</span></div><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Lihat di Shopee →</a></li>`).join("");
+document.getElementById("older").innerHTML=D.older.length?[...D.older].sort((x,y)=>(y.n||0)-(x.n||0)).map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener"><b style="flex:none;min-width:34px;height:34px;border-radius:9px;background:var(--card2);display:grid;place-items:center;font-weight:800;color:#ffe9b0">${esc(p.n||'')}</b>${p.img?`<img class="tm" src="${esc(p.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:""}<em style="flex:1;font-style:normal">${esc(p.name)}</em><span>${esc(p.date)}</span></a></li>`).join(""):'<li><p class="empty">Belum ada, besok mulai terisi.</p></li>';
 };
 const sc=document.createElement('script');sc.src='data.js?t='+Date.now();sc.onload=render;sc.onerror=render;document.body.appendChild(sc);
 }
