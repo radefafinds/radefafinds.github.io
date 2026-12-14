@@ -1,13 +1,13 @@
 window.RF = {
   updated: "14 Desember 2026",
   today: [
-    {"n": 1, "name": "Kotak Bekal Lipat Silikon MAESTRO", "why": "Silikon food grade yang bisa dilipat jadi pipih, tutupnya rapat pakai pengunci biar gak tumpah.", "price": "±Rp38rb", "sold": "10RB+ terjual", "url": "https://s.shopee.co.id/4B2GwI3Gzv"},
-    {"n": 2, "name": "Lampu Sensor Gerak Magnet", "why": "Lampu LED batang yang nyala otomatis pas ada gerakan, nempel pakai magnet dan bisa dicas.", "price": "±Rp26rb", "sold": "10RB+ terjual", "url": "https://s.shopee.co.id/7KzIi8HDDl"},
-    {"n": 3, "name": "Papan Silikon Penahan Cipratan Wastafel", "why": "Dipasang di belakang wastafel pakai suction cup, cipratan air balik ke bak cuci.", "price": "±Rp24rb", "sold": "10RB+ terjual", "url": "https://s.shopee.co.id/6AnLJvBeS4"}
+    {"n": 4, "name": "Kotak Bekal Lipat Silikon MAESTRO", "why": "Silikon food grade yang bisa dilipat jadi pipih, tutupnya rapat pakai pengunci biar gak tumpah.", "price": "±Rp38rb", "sold": "10RB+ terjual", "url": "https://s.shopee.co.id/4B2GwI3Gzv"},
+    {"n": 5, "name": "Lampu Sensor Gerak Magnet", "why": "Lampu LED batang yang nyala otomatis pas ada gerakan, nempel pakai magnet dan bisa dicas.", "price": "±Rp26rb", "sold": "10RB+ terjual", "url": "https://s.shopee.co.id/7KzIi8HDDl"},
+    {"n": 6, "name": "Papan Silikon Penahan Cipratan Wastafel", "why": "Dipasang di belakang wastafel pakai suction cup, cipratan air balik ke bak cuci.", "price": "±Rp24rb", "sold": "10RB+ terjual", "url": "https://s.shopee.co.id/6AnLJvBeS4"}
   ],
   older: [
-    {"name": "Kipas Turbo Goojodoq GFS001", "url": "https://s.shopee.co.id/7fc2ltLjHA", "date": "10 Des", "added": 1796907600000},
-    {"name": "Jas Hujan Setelan MERUS", "url": "https://s.shopee.co.id/1CbdnTbWo", "date": "10 Des", "added": 1796896800000},
-    {"name": "Jas Hujan Ransel EXTERJAS", "url": "https://s.shopee.co.id/3B9dPadORe", "date": "10 Des", "added": 1796878800000}
+    {"n": 3, "name": "Kipas Turbo Goojodoq GFS001", "url": "https://s.shopee.co.id/7fc2ltLjHA", "date": "10 Des", "added": 1796907600000},
+    {"n": 2, "name": "Jas Hujan Setelan MERUS", "url": "https://s.shopee.co.id/1CbdnTbWo", "date": "10 Des", "added": 1796896800000},
+    {"n": 1, "name": "Jas Hujan Ransel EXTERJAS", "url": "https://s.shopee.co.id/3B9dPadORe", "date": "10 Des", "added": 1796878800000}
   ]
 };
